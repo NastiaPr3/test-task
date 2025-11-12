@@ -1,0 +1,15 @@
+build/
+dist/
+coverage/
+node_modules/
+public/
+.storybook-static/
+
+# Generated files
+*.d.ts
+serviceWorker.js
+reportWebVitals.ts
+
+# Config files
+*.config.js
+*.config.ts

@@ -1,0 +1,98 @@
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.input-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 2px;
+}
+
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.input-container:focus-within {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.input-container.input-error {
+  border-color: #ef4444;
+}
+
+.input-container.input-error:focus-within {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.input-field {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #1f2937;
+  background: transparent;
+  border-radius: 6px;
+}
+
+.input-field::placeholder {
+  color: #9ca3af;
+}
+
+.input-icons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-right: 8px;
+}
+
+.input-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  color: #6b7280;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.input-icon:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.input-icon:active {
+  transform: scale(0.95);
+}
+
+.clear-icon {
+  color: #9ca3af;
+}
+
+.clear-icon:hover {
+  color: #ef4444;
+  background: #fef2f2;
+}
+
+.input-error-text {
+  font-size: 13px;
+  color: #ef4444;
+  margin-top: 2px;
+}
